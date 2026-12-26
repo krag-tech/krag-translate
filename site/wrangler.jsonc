@@ -1,0 +1,9 @@
+{
+  "name": "krag-translate",
+  "routes": [{ "pattern": "translate.krag.lk", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  "compatibility_date": "2026-12-01",
+  // Static files only, no server code. Run build.sh first.
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+}

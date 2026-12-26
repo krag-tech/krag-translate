@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KRAG Translate | A language switcher for your website</title>
+<meta name="description" content="One small file adds a language switcher to any website. Visitors read it in Sinhala, Tamil or over 200 other languages, through Google Translate. Free and open source.">
+<link rel="canonical" href="https://translate.krag.lk/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#00583d">
+<meta property="og:type" content="website"><meta property="og:site_name" content="KRAG Translate"><meta property="og:title" content="KRAG Translate"><meta property="og:description" content="One small file adds a language switcher to any website."><meta property="og:url" content="https://translate.krag.lk/">
+<meta property="og:image" content="https://translate.krag.lk/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A green road sign that says welcome in Sinhala, Tamil and English"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"KRAG Translate","description":"A language switcher for any website, through Google Translate.","codeRepository":"https://github.com/krag-tech/krag-translate","programmingLanguage":"JavaScript","license":"https://opensource.org/license/mit","url":"https://translate.krag.lk/","author":{"@type":"Organization","name":"KRAG","url":"https://krag.lk"}}</script>
+<link rel="stylesheet" href="/site.css"><script src="/krag-translate.js" defer></script><script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap"><a class="logo notranslate" translate="no" href="/">KRAG Translate</a><nav aria-label="Main"><a href="#add">Add it</a><a href="https://github.com/krag-tech/krag-translate">GitHub</a></nav></header>
+<main id="main">
+<section class="wrap hero">
+  <div class="sign notranslate" translate="no" role="img" aria-label="A road sign that says welcome in Sinhala, Tamil and English"><b lang="si">ආයුබෝවන්</b><b lang="ta">வணக்கம்</b><b lang="en">Welcome</b><i></i><i></i></div>
+  <div class="say">
+    <h1>Let people read your website in their own language</h1>
+    <p>One small file adds a language switcher. Google Translate does the translating, and the switcher looks like part of your site. Try it on this page.</p>
+    <div class="try"><krag-translate id="demo" languages="en si ta hi fr ar" flags></krag-translate><a href="https://github.com/krag-tech/krag-translate/releases/latest/download/krag-translate.zip">Download the file</a></div>
+  </div>
+</section>
+
+<section class="wrap" id="add">
+  <h2>Add it in two lines</h2>
+  <div class="cols"><div><p>Put <code class="notranslate" translate="no">krag-translate.js</code> on your website. Load it, and place the switcher where you want it. List the languages you like.</p><p>The page's own language comes from <code class="notranslate" translate="no">&lt;html lang="en"&gt;</code>, so check that it is right.</p></div><pre translate="no" class="notranslate"><code>&lt;script src=&quot;/krag-translate.js&quot; defer&gt;&lt;/script&gt;
+
+&lt;krag-translate languages=&quot;en si ta&quot;&gt;&lt;/krag-translate&gt;</code></pre></div>
+</section>
+
+<section class="wrap looks">
+  <h2>Three looks</h2>
+  <div class="three">
+    <div><h3>Menu</h3><p>For a header. It takes the space of one button.</p><div class="stage"><krag-translate languages="en si ta" flags></krag-translate></div><pre translate="no" class="notranslate"><code>&lt;krag-translate languages=&quot;en si ta&quot; flags&gt;</code></pre></div>
+    <div><h3>List</h3><p>For a side column or a phone menu.</p><div class="stage"><krag-translate look="list" languages="en si ta" flags></krag-translate></div><pre translate="no" class="notranslate"><code>&lt;krag-translate look=&quot;list&quot; languages=&quot;en si ta&quot; flags&gt;</code></pre></div>
+    <div><h3>Text</h3><p>For a footer or the top line. Without flags.</p><div class="stage"><krag-translate look="text" languages="en si ta"></krag-translate></div><pre translate="no" class="notranslate"><code>&lt;krag-translate look=&quot;text&quot; languages=&quot;en si ta&quot;&gt;</code></pre></div>
+  </div>
+  <p class="after">Colours and corners follow your page, and you can set them. The <a href="https://github.com/krag-tech/krag-translate#readme">full guide</a> has every setting.</p>
+</section>
+
+<section class="wrap">
+  <h2>Made to stay out of the way</h2>
+  <ul class="facts">
+    <li><h3>Nothing from Google until someone chooses</h3><p>Visitors who read the page as it is are not sent to Google at all, and your page stays fast.</p></li>
+    <li><h3>It leaves your design alone</h3><p>Its styles can't change your page, and your styles can't break it. Google's own bar stays hidden.</p></li>
+    <li><h3>It works without a mouse</h3><p>Every language is a real button, named in its own script, so people find it even when they can't read the page.</p></li>
+    <li><h3>It remembers</h3><p>The choice stays from page to page. One click brings back the original words.</p></li>
+  </ul>
+</section>
+
+<section class="limits"><div class="wrap">
+  <h2>When not to use it</h2>
+  <p>A machine makes these translations, and it makes mistakes. For prices, contracts, medicine or your most important page, ask a person to translate it.</p>
+  <p>Search engines see only your original language. And when someone chooses a language, the words on that page go to Google, so leave it off pages with private details.</p>
+</div></section>
+</main>
+<footer class="wrap"><p>Made by <a href="https://krag.lk">KRAG</a> in Sri Lanka. MIT licence.</p><p>Not connected to or approved by Google.</p></footer>
+</body></html>
