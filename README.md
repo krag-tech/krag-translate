@@ -1,5 +1,7 @@
 # KRAG Translate
 
+[![A road sign that says welcome in Sinhala, Tamil and English, next to the language switcher](.github/cover.webp)](https://translate.krag.lk)
+
 A language switcher for any website. One file, no other libraries. Google Translate does the translating.
 
 **Try it: [translate.krag.lk](https://translate.krag.lk)**
